@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/codeWithSahil111/My-leetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/codeWithSahil111/My-leetCode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/codeWithSahil111/My-leetCode/tree/master/0198-house-robber) |
+| [0357-count-numbers-with-unique-digits](https://github.com/codeWithSahil111/My-leetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0392-is-subsequence](https://github.com/codeWithSahil111/My-leetCode/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/codeWithSahil111/My-leetCode/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/codeWithSahil111/My-leetCode/tree/master/0877-stone-game) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/codeWithSahil111/My-leetCode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/codeWithSahil111/My-leetCode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/codeWithSahil111/My-leetCode/tree/master/0292-nim-game) |
+| [0357-count-numbers-with-unique-digits](https://github.com/codeWithSahil111/My-leetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0412-fizz-buzz](https://github.com/codeWithSahil111/My-leetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/codeWithSahil111/My-leetCode/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/codeWithSahil111/My-leetCode/tree/master/0507-perfect-number) |
@@ -595,4 +597,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/codeWithSahil111/My-leetCode/tree/master/0005-longest-palindromic-substring) |
+## Backtracking
+|  |
+| ------- |
+| [0357-count-numbers-with-unique-digits](https://github.com/codeWithSahil111/My-leetCode/tree/master/0357-count-numbers-with-unique-digits) |
 <!---LeetCode Topics End-->
