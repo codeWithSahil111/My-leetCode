@@ -324,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/codeWithSahil111/My-leetCode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/codeWithSahil111/My-leetCode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/codeWithSahil111/My-leetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/codeWithSahil111/My-leetCode/tree/master/0319-bulb-switcher) |
 | [0357-count-numbers-with-unique-digits](https://github.com/codeWithSahil111/My-leetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0412-fizz-buzz](https://github.com/codeWithSahil111/My-leetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/codeWithSahil111/My-leetCode/tree/master/0415-add-strings) |
@@ -419,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/codeWithSahil111/My-leetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/codeWithSahil111/My-leetCode/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/codeWithSahil111/My-leetCode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
